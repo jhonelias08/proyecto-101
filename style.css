@@ -1,0 +1,70 @@
+
+
+*{ /*selecciona todos los elementos*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #DF7B34;
+    background: linear-gradient(179deg,rgba(223, 123, 52, 1) 5%, rgba(37, 38, 46, 1) 74%);
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    color: rgba(223, 123, 52, 1);
+    height: 100vh;
+}
+h1{
+    font-family: "Bungee", sans-serif;
+    font-size: 2rem;
+}
+#mensaje{
+    font-family: "Bungee", sans-serif;
+    font-size: 1.25rem;
+}
+.game-card{
+    max-width: 420px;
+    height: 410px;
+    background: rgb(46, 48, 57);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.controls{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px 10px;
+
+}
+
+#inputIntento, #btnAdivinar, #btnReiniciar{
+    border-radius: 10px;
+    background-color: rgb(46, 48, 57);
+    color: rgba(249, 237, 201);
+    border: 2px solid rgba(223, 123, 52, 1);
+    height: 50px;
+    width: 100px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+#btnReiniciar{
+    margin-top: 10px;
+    width: 50%;
+}
+
+#btnAdivinar:hover{
+    background-color: rgba(223, 123, 52, 1);
+    cursor: pointer;
+}
+p{
+    margin-top: 10px;
+}
+
+#btnReiniciar:hover{
+    background-color: rgba(223, 123, 52, 1);
+    cursor: pointer;
+}
